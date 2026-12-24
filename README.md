@@ -22,6 +22,6 @@
 
 <p align="center">
 <a href="mailto:vibelycoding@proton.me">
-<img src="https://img.shields.io/badge/Email-vibelycoding%40proton.me-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-tbd%40tbd-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white"/>
 </a>
 </p>
